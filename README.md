@@ -156,6 +156,40 @@ language); a `beat` each way every second or two tells each side the other is st
 `assets/js/display.js` draws it, `assets/css/display.css` styles it. The message list is in
 the header of `display-link.js`.
 
+## Dependencies per platform
+
+| | Use | Add music (`tools/`) | Lyrics timing (`tools/lyricsync.py`) |
+|---|---|---|---|
+| **Linux** | any current browser, nothing to install | Python 3, Pillow, yt-dlp | also ffmpeg and faster-whisper |
+| **macOS** | any current browser, nothing to install | Python 3, Pillow, yt-dlp | also ffmpeg and faster-whisper |
+| **Windows** | any current browser, nothing to install | not tried on Windows | not tried on Windows |
+
+A local copy of the site runs with `python3 -m http.server`. The tools:
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install python3-pillow yt-dlp ffmpeg-free
+```
+
+```
+# Debian / Ubuntu (Debian's yt-dlp falls behind YouTube; `pipx install yt-dlp` gets the current one)
+sudo apt install python3-pil python3-venv yt-dlp ffmpeg
+```
+
+```
+# macOS, Homebrew only
+brew install python pillow yt-dlp ffmpeg
+```
+
+faster-whisper goes in the voice venv, which `lyricsync.py` finds by itself (`MG_WHISPER_PY`
+points elsewhere). Its first run downloads the model unless it is already in
+`~/.local/share/voice/models` (`MG_WHISPER_MODELS`):
+
+```
+python3 -m venv ~/.local/share/voice/venv
+~/.local/share/voice/venv/bin/pip install faster-whisper
+```
+
 ## Adding music
 
 ### Many songs at once — `tools/addsong_web.py` → **Batch**
