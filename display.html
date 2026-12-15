@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Music Display</title>
+    <link rel="jslicense" href="jslicense.html">
     <meta name="description" content="The TV display of the Music Wall: big lyrics, dancing mascots or the cover wall, following the music page open in the same browser.">
     <meta name="robots" content="noindex">
     <!-- The TV / projector output of index.html (assets/js/display.js). A
@@ -11,6 +12,7 @@
          page over BroadcastChannel('musicgrid'); see display-link.js. -->
     <meta name="theme-color" content="#050505">
     <script>
+    // @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
     (function () {
       var d = document.documentElement, t = null;
       function pick(v) { return v === 'gold' ? 'gold' : (v === 'color' || v === 'colour') ? 'color' : null; }
@@ -22,6 +24,7 @@
       try { mode = new URLSearchParams(location.search).get('mode') || localStorage.getItem('mg_display_mode'); } catch (e) {}
       d.setAttribute('data-mode', /^(karaoke|party|ambient)$/.test(mode || '') ? mode : 'party');
     })();
+    // @license-end
     </script>
     <link rel="stylesheet" href="fonts/carino-fonts.css">
     <link rel="stylesheet" href="carino-ui.css">

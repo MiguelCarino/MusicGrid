@@ -8,6 +8,7 @@
 
 const I18N = {
     es: {
+        "JavaScript licence information": "Información de licencias de JavaScript",
         "Lyrics animation": "Animación de la letra",
         "Mix": "Mezcla",
         "Rise": "Subir",
@@ -271,6 +272,7 @@ const I18N = {
         "Personal picks": "Selección personal",
     },
     'pt-BR': {
+        "JavaScript licence information": "Informações de licença do JavaScript",
         "Lyrics animation": "Animação da letra",
         "Mix": "Mistura",
         "Rise": "Subir",
@@ -529,6 +531,7 @@ const I18N = {
         "Personal picks": "Seleção pessoal",
     },
     ja: {
+        "JavaScript licence information": "JavaScriptのライセンス情報",
         "Lyrics animation": "歌詞のアニメーション",
         "Mix": "ミックス",
         "Rise": "上昇",
@@ -787,6 +790,7 @@ const I18N = {
         "Personal picks": "個人セレクト",
     },
     ru: {
+        "JavaScript licence information": "Сведения о лицензиях JavaScript",
         "Lyrics animation": "Анимация текста",
         "Mix": "Микс",
         "Rise": "Вверх",
