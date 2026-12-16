@@ -8,7 +8,7 @@
 
 const I18N = {
     es: {
-        "JavaScript licence information": "Información de licencias de JavaScript",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.",
         "Lyrics animation": "Animación de la letra",
         "Mix": "Mezcla",
         "Rise": "Subir",
@@ -272,7 +272,7 @@ const I18N = {
         "Personal picks": "Selección personal",
     },
     'pt-BR': {
-        "JavaScript licence information": "Informações de licença do JavaScript",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.",
         "Lyrics animation": "Animação da letra",
         "Mix": "Mistura",
         "Rise": "Subir",
@@ -531,7 +531,7 @@ const I18N = {
         "Personal picks": "Seleção pessoal",
     },
     ja: {
-        "JavaScript licence information": "JavaScriptのライセンス情報",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。",
         "Lyrics animation": "歌詞のアニメーション",
         "Mix": "ミックス",
         "Rise": "上昇",
@@ -790,7 +790,7 @@ const I18N = {
         "Personal picks": "個人セレクト",
     },
     ru: {
-        "JavaScript licence information": "Сведения о лицензиях JavaScript",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.",
         "Lyrics animation": "Анимация текста",
         "Mix": "Микс",
         "Rise": "Вверх",
