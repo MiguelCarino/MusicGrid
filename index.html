@@ -32,6 +32,7 @@
          (shared across *.carino.systems) > localStorage > Gold & Black. -->
     <meta name="theme-color" content="#050505" id="carinoThemeColor">
     <script>
+    // @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
     (function () {
       var d = document.documentElement, t = null;
       function pick(v) { return v === 'gold' ? 'gold' : (v === 'color' || v === 'colour') ? 'color' : null; }
@@ -44,6 +45,7 @@
       var meta = document.getElementById('carinoThemeColor');
       if (meta) meta.content = t === 'gold' ? '#050505' : (dark ? '#0e1420' : '#eef3fc');
     })();
+    // @license-end
     </script>
     <link rel="stylesheet" href="fonts/carino-fonts.css">
     <link rel="stylesheet" href="carino-ui.css">
@@ -455,6 +457,10 @@
         <p data-i18n>Nothing loads from outside until you play a song. Then the video comes from YouTube (youtube-nocookie.com) and the lyrics from LRCLIB (lrclib.net).</p>
         <p data-i18n>A personal project, for home and house parties with friends. It is not made or meant for commercial or public use.</p>
         <p data-i18n>Songs play through YouTube's own embedded player and lyrics are fetched from LRCLIB while a song plays; neither is hosted here. Playing music in a business or at a public event needs its own licences.</p>
+    </div>
+    <!-- The navbar's About window shows this in its Licence tab. -->
+    <div data-carino-licence hidden>
+      <p class="cn-third"><span data-i18n>JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.</span> <a href="jslicense.html" rel="jslicense">jslicense.html</a></p>
     </div>
 </body>
 </html>

@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MusicGrid — Library</title>
+<link rel="jslicense" href="../jslicense.html">
 <!-- The staged music library (batchadd.py library FILE). Approve or skip by
      artist, album or song, fix the suggested moods, then "Fetch approved"
      sends them to the /batch inbox for the last check before they're written. -->
@@ -122,6 +123,7 @@
 <div id="list"></div>
 
 <script>
+// @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
 'use strict';
 /* The whole library is drawn at once as one HTML string (no per-row listeners:
    one delegated handler on #list), artists and albums open. The mood menu is a
@@ -456,6 +458,7 @@ async function poll() {
   else { take(d.items); render(); }
 }
 load().then(() => { if (job.running) poll(); }).catch(e => { $('stateLine').textContent = 'error: ' + e.message; });
+// @license-end
 </script>
 </body>
 </html>
